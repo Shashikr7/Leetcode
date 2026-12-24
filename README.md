@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Shashikr7/Leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shashikr7/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/Shashikr7/Leetcode/tree/master/0053-maximum-subarray) |
 | [0229-majority-element-ii](https://github.com/Shashikr7/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Shashikr7/Leetcode/tree/master/0268-missing-number) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Shashikr7/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Shashikr7/Leetcode/tree/master/0053-maximum-subarray) |
 | [0509-fibonacci-number](https://github.com/Shashikr7/Leetcode/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -133,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shashikr7/Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Shashikr7/Leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
