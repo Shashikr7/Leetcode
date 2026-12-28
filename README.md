@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Shashikr7/Leetcode/tree/master/0053-maximum-subarray) |
 | [0229-majority-element-ii](https://github.com/Shashikr7/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Shashikr7/Leetcode/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/Shashikr7/Leetcode/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/Shashikr7/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Shashikr7/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shashikr7/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Shashikr7/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0455-assign-cookies](https://github.com/Shashikr7/Leetcode/tree/master/0455-assign-cookies) |
 ## String
 |  |
 | ------- |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Shashikr7/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Shashikr7/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Shashikr7/Leetcode/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/Shashikr7/Leetcode/tree/master/0455-assign-cookies) |
 ## Counting
 |  |
 | ------- |
@@ -132,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/Shashikr7/Leetcode/tree/master/0455-assign-cookies) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shashikr7/Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Enumeration
 |  |
@@ -145,4 +149,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Shashikr7/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Shashikr7/Leetcode/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
