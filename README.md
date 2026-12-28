@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Shashikr7/Leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shashikr7/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Shashikr7/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Shashikr7/Leetcode/tree/master/0055-jump-game) |
 | [0229-majority-element-ii](https://github.com/Shashikr7/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Shashikr7/Leetcode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/Shashikr7/Leetcode/tree/master/0455-assign-cookies) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Shashikr7/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Shashikr7/Leetcode/tree/master/0055-jump-game) |
 | [0509-fibonacci-number](https://github.com/Shashikr7/Leetcode/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Shashikr7/Leetcode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Shashikr7/Leetcode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Shashikr7/Leetcode/tree/master/0860-lemonade-change) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shashikr7/Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
