@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Shashikr7/Leetcode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/Shashikr7/Leetcode/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/Shashikr7/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0860-lemonade-change](https://github.com/Shashikr7/Leetcode/tree/master/0860-lemonade-change) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Shashikr7/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
 |  |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Shashikr7/Leetcode/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/Shashikr7/Leetcode/tree/master/0860-lemonade-change) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shashikr7/Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Enumeration
 |  |
